@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./output.css" rel="stylesheet" />
+  </head>
+<body>
+   <!-- Media query rules
+    sm	640px	  @media (min-width: 640px)
+    md	768px	  @media (min-width: 768px) 
+    lg	1024px	@media (min-width: 1024px) 
+    xl	1280px	@media (min-width: 1280px)
+    2xl	1536px	@media (min-width: 1536px)
+    -->
+
+<div class="flex justify-between px-4 py-2 items-center text-white shadow-md bg-gray-300 md:bg-gray-500 lg:bg-gray-900 lg:text-yellow-500 md:text-orange-500">
+  <div><img src="/img/42511000-portrait-of-little-african-american-little-girl-sitting-on-the-floor-and-playing-black-people.jpg" width="30" alt=""></div>
+
+  <ul class="hidden md:flex text-xs gap-3 ">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">ABout</a></li>
+    <li><a href="#">Service</a></li>
+    <li><a href="#">Analysis</a></li>
+    <li><a href="#">Dashboard</a></li>
+  </ul>
+
+  <div class="text-xs flex gap-4">
+    <button class="px-6 py-1 rounded-md bg-green-900 text-white">Sign in</button>
+    <button class="px-6 py-1 rounded-md bg-blue-900 text-white">Sign up</button>
+  </div>
+</div>
+
+<div class="w-full max-w-2xl">
+  <!-- carousel container -->
+   <div class="flex overflow-x-auto overflow-y-hidden snap-x snap-mandatory scroll-smooth">
+
+    <!-- slide 1 -->
+     <div class="min-w-full snap-center">
+      <div class="h-64 bg-blue-500 flex items-center justify-center text-white text-2xl">
+        <img src="/img/pexels-vasilisananiadis-5629850.jpg" alt="">
+      </div>
+     </div>
+
+     <!-- slide 2 -->
+     <div class="min-w-full snap-center">
+      <div class="h-64 bg-red-500 flex items-center justify-center text-white text-2xl">
+        <img src="/img/42511000-portrait-of-little-african-american-little-girl-sitting-on-the-floor-and-playing-black-people.jpg" alt="">
+      </div>
+     </div>
+
+     <!-- slide 3 -->
+     <div class="min-w-full snap-center">
+      <div class="h-64 bg-green-500 flex items-center justify-center text-white text-2xl vicky2">
+        Slide 4
+      </div>
+     </div>
+   </div>
+</div>
+</body>
+</html>
